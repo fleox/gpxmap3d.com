@@ -1,4 +1,27 @@
+# GPX Map 3D — every public page may be crawled, by search engines and by
+# AI assistants / answer engines alike (we want routes to be cited).
 User-agent: *
 Allow: /
 
+# AI crawlers, listed explicitly so blanket "block AI" defaults never apply.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://www.gpxmap3d.com/sitemap.xml
+# AI-readable site map: https://www.gpxmap3d.com/llms.txt

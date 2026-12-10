@@ -25,7 +25,7 @@
  * the previous cache entirely (used in the `activate` handler below).
  */
 
-const CACHE = 'gpx-map-v3';
+const CACHE = 'gpx-map-v4';
 
 self.addEventListener('install', (event) => {
   // Activate immediately — don't wait for all tabs to close.

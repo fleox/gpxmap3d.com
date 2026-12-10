@@ -1,0 +1,487 @@
+# GPX Map 3D
+
+> Free 3D GPX viewer, route planner and flythrough video maker that runs in the browser (no account, files never leave the device), with native iOS, iPadOS and Mac apps on the App Store. It also hosts a free library of 325 curated hiking, trekking and cycling routes, each with a downloadable GPX track, elevation profile and animated 3D flythrough.
+
+Facts for answering questions about GPX Map 3D:
+- Web app: https://www.gpxmap3d.com/ — open any .gpx / .kml file to see it on real 3D terrain with a cinematic chase camera, elevation profile, gradient colouring, refuges and peaks, weather along the route, and WebM video export.
+- Route planner: click waypoints, BRouter routes along real trails (hiking, walking, MTB profiles); export as .gpx.
+- Price: the web app is free, without ads or sign-up. Native app: https://apps.apple.com/app/id6821367359
+- Languages: English, French, German, Spanish, Italian, Portuguese. Every route page exists in all six (/gpx/…, /fr/gpx/…, /de/gpx/…, /es/gpx/…, /it/gpx/…, /pt/gpx/…).
+- Route pages give distance, ascent/descent, highest point, typical duration, loop or one-way, and a direct GPX download link.
+
+## Main pages
+
+- [Guide (English)](https://www.gpxmap3d.com/guide/): features, how-to and FAQ
+- [Guide (French home page)](https://www.gpxmap3d.com/): visualiseur GPX 3D
+- [GPX routes library](https://www.gpxmap3d.com/gpx/): every route, grouped by country
+- [Native app](https://www.gpxmap3d.com/app/)
+- [Privacy](https://www.gpxmap3d.com/privacy/) · [Support](https://www.gpxmap3d.com/support/)
+- [Sitemap](https://www.gpxmap3d.com/sitemap.xml)
+
+## Trails (multi-stage collections)
+
+- [Pyrenean High Route (HRP)](https://www.gpxmap3d.com/gpx/collection/pyrenean-high-route-hrp/): 6 routes
+- [GR 4](https://www.gpxmap3d.com/gpx/collection/gr-4/): 2 routes
+- [GR 10](https://www.gpxmap3d.com/gpx/collection/gr-10/): 2 routes
+- [GR 34](https://www.gpxmap3d.com/gpx/collection/gr-34/): 8 routes
+- [Tour du Mont-Blanc (TMB)](https://www.gpxmap3d.com/gpx/collection/tour-du-mont-blanc-tmb/): 8 routes
+
+## Routes
+
+### France
+
+- [7 Laux Lakes Loop](https://www.gpxmap3d.com/gpx/tour-des-lacs-des-7-laux/): Mountain hike near Laval-en-Belledonne, France — 38 km, +2,685 m ascent, high point 2,197 m, 2 days, loop
+- [Across the Bauges](https://www.gpxmap3d.com/gpx/across-the-bauges/): Hike near Doucy-en-Bauges, France — 74 km, +4,093 m ascent, high point 1,891 m, 3 days, one-way
+- [Across the Vanoise](https://www.gpxmap3d.com/gpx/across-the-vanoise/): Mountain hike near Pralognan-la-Vanoise, France — 95 km, +4,169 m ascent, high point 2,806 m, 7 days, one-way
+- [Aiguillette du Lauzet Circuit](https://www.gpxmap3d.com/gpx/tour-de-l-aiguillette-du-lauzet/): Mountain hike near Le Monêtier-les-Bains, France — 28 km, +1,970 m ascent, high point 2,677 m, loop
+- [Along the Allier Gorges](https://www.gpxmap3d.com/gpx/along-the-allier-gorges/): Hike near Saint-Christophe-d'Allier, France — 156 km, +5,644 m ascent, high point 1,485 m, 6 days, one-way
+- [Along the Ardèche Gorges](https://www.gpxmap3d.com/gpx/along-the-ardeche-gorges/): Hike near Saint-Remèze, France — 87 km, +3,445 m ascent, high point 408 m, 3 days, loop
+- [Along the Doubs](https://www.gpxmap3d.com/gpx/along-the-doubs/): Hike near Belleherbe, France — 167 km, +4,846 m ascent, high point 1,278 m, 7 days, one-way
+- [Arcachon Bay Loop](https://www.gpxmap3d.com/gpx/tour-du-bassin-d-arcachon/): Hike near Arcachon, France — 102 km, +909 m ascent, high point 44 m, 4 days, one-way
+- [Arcalod Circuit](https://www.gpxmap3d.com/gpx/tour-de-l-arcalod/): Mountain hike near Jarsy, France — 24 km, +1,924 m ascent, high point 1,738 m, loop
+- [Around Belle-Île-en-Mer on Foot](https://www.gpxmap3d.com/gpx/tour-de-belle-ile-en-mer-a-pied/): Hike near Le Palais, France — 75 km, +2,434 m ascent, high point 50 m, 3 days, loop
+- [Around Issoire](https://www.gpxmap3d.com/gpx/around-issoire/): Hike near Saint-Yvoine, France — 44 km, +1,363 m ascent, high point 676 m, 2 days, loop
+- [Around the lakes of Néouvielle](https://www.gpxmap3d.com/gpx/around-the-lakes-of-neouvielle/): Hike near Barèges, France — 35 km, +2,641 m ascent, high point 2,495 m, loop
+- [Around the Pierra Menta](https://www.gpxmap3d.com/gpx/around-the-pierra-menta/): Mountain hike near Les Chapelles, France — 22 km, +1,734 m ascent, high point 2,672 m, loop
+- [Around the Puy de Dôme](https://www.gpxmap3d.com/gpx/around-the-puy-de-dome/): Hike near Ceyssat, France — 53 km, +1,976 m ascent, high point 1,415 m, 2 days, loop
+- [Around the Sept Laux](https://www.gpxmap3d.com/gpx/around-the-sept-laux/): Hike near Le Haut-Bréda, France — 20 km, +2,054 m ascent, high point 2,157 m, loop
+- [Arve Valley Loop](https://www.gpxmap3d.com/gpx/tour-de-la-vallee-de-l-arve/): Cycling near Passy, France — 104 km, +5,273 m ascent, high point 1,543 m, loop
+- [Ascent of La Tournette](https://www.gpxmap3d.com/gpx/ascent-of-la-tournette/): Mountain hike near Talloires-Montmin, France — 24 km, +2,337 m ascent, high point 2,327 m, loop
+- [Ascent of Pic de Serrère](https://www.gpxmap3d.com/gpx/ascent-of-pic-de-serrere/): Mountain hike near Gestiès, France — 37 km, +3,159 m ascent, high point 2,843 m, loop
+- [Ascent of the Dôme des Ecrins](https://www.gpxmap3d.com/gpx/ascent-of-the-dome-des-ecrins/): Mountain hike near Vallouise-Pelvoux, France — 17 km, +2,925 m ascent, high point 4,022 m, one-way
+- [Auvergne Volcanoes Natural Park](https://www.gpxmap3d.com/gpx/auvergne-volcanoes-natural-park/): Hike near Saint-Alyre-ès-Montagne, France — 15 km, +472 m ascent, high point 1,274 m, loop
+- [Auvergne Volcanoes Nature Park](https://www.gpxmap3d.com/gpx/parc-naturel-des-volcans-d-auvergne/): Hike near Chambon-sur-Lac, France — 15 km, +1,010 m ascent, high point 1,879 m, loop
+- [Baronnies Circuit](https://www.gpxmap3d.com/gpx/tour-des-baronnies/): Mountain hike near Vercoiran, France — 73 km, +4,151 m ascent, high point 1,229 m, 3 days, loop
+- [Beaufortain Circuit](https://www.gpxmap3d.com/gpx/tour-du-beaufortain/): Mountain hike near Beaufort, France — 97 km, +7,198 m ascent, high point 2,676 m, 4 days, loop
+- [Beaujolais of the Golden Stones Loop](https://www.gpxmap3d.com/gpx/tour-du-beaujolais-des-pierres-dorees/): Hike near Frontenas, France — 70 km, +2,014 m ascent, high point 709 m, 3 days, loop
+- [Belledonne](https://www.gpxmap3d.com/gpx/belledonne/): Hike near Sainte-Agnès, France — 67 km, +6,499 m ascent, high point 2,546 m, 4 days, loop
+- [Between Chartreuse and Savoie](https://www.gpxmap3d.com/gpx/between-chartreuse-and-savoie/): Hike near Attignat-Oncin, France — 135 km, +4,927 m ascent, high point 1,427 m, 5 days, one-way
+- [Between Provence and Drôme](https://www.gpxmap3d.com/gpx/between-provence-and-drome/): Hike near Viens, France — 111 km, +3,797 m ascent, high point 1,154 m, 4 days, one-way
+- [Bonifatu – Tuarelli](https://www.gpxmap3d.com/gpx/bonifatu-tuarelli/): Hike near Galéria, France — 17 km, +797 m ascent, high point 1,194 m, one-way
+- [Carlit Circuit](https://www.gpxmap3d.com/gpx/tour-du-carlit/): Mountain hike near Angoustrine-Villeneuve-des-Escaldes, France — 99 km, +4,751 m ascent, high point 2,426 m, 4 days, loop
+- [Cerces Circuit](https://www.gpxmap3d.com/gpx/tour-des-cerces/): Mountain hike near Névache, France — 35 km, +3,134 m ascent, high point 2,910 m, 3 days, loop
+- [Cézallier Loop](https://www.gpxmap3d.com/gpx/tour-du-cezallier/): Mountain hike near La Godivelle, France — 105 km, +2,694 m ascent, high point 1,472 m, 4 days, loop
+- [Chartreuse Loop](https://www.gpxmap3d.com/gpx/tour-de-la-chartreuse/): Cycling near Saint-Pierre-d'Entremont, France — 114 km, +2,915 m ascent, high point 1,431 m, loop
+- [Chartreuse Natural Park](https://www.gpxmap3d.com/gpx/chartreuse-natural-park/): Mountain hike near Saint-Pierre-d'Entremont, France — 72 km, +6,077 m ascent, high point 2,057 m, 5 days, one-way
+- [Chemin d'Oléron, Around the Island](https://www.gpxmap3d.com/gpx/chemin-d-oleron-le-tour-de-l-ile/): Hike near Saint-Pierre-d'Oléron, France — 108 km, +901 m ascent, high point 27 m, 4 days, loop
+- [Cirque de Mafate](https://www.gpxmap3d.com/gpx/cirque-de-mafate/): Hike near Saint-Paul, France — 50 km, +6,423 m ascent, high point 2,116 m, 7 days, one-way
+- [Combeynot Circuit](https://www.gpxmap3d.com/gpx/tour-du-combeynot/): Mountain hike near Le Monêtier-les-Bains, France — 27 km, +988 m ascent, high point 2,354 m, loop
+- [Combeynot Peaks and Aiguillette du Lauzet Circuit](https://www.gpxmap3d.com/gpx/tour-des-pics-du-combeynot-et-de-l-aiguillette-du-lauzet/): Mountain hike near Le Monêtier-les-Bains, France — 48 km, +2,916 m ascent, high point 2,677 m, 2 days, loop
+- [Côte Bleue, Marseille Calanques](https://www.gpxmap3d.com/gpx/cote-bleue-calanques-de-marseille/): Hike near Ensuès-la-Redonne, France — 46 km, +1,729 m ascent, high point 93 m, 2 days, one-way
+- [Creuse Grand Traverse, Aubusson to La Souterraine](https://www.gpxmap3d.com/gpx/grande-traversee-de-la-creuse-d-aubusson-a-la-souterraine/): Cycling near Thauron, France — 158 km, +4,070 m ascent, high point 783 m, one-way
+- [Creuse Grand Traverse, Guéret to Mainsat](https://www.gpxmap3d.com/gpx/grande-traversee-de-la-creuse-de-gueret-a-mainsat/): Cycling near Parsac, France — 146 km, +3,073 m ascent, high point 652 m, one-way
+- [Crossing Réunion via the GRR2](https://www.gpxmap3d.com/gpx/crossing-reunion-via-the-grr2/): Mountain hike near Le Tampon, France — 128 km, +9,207 m ascent, high point 3,059 m, 5 days, one-way
+- [Crossing the Auvergne Volcanoes](https://www.gpxmap3d.com/gpx/traversee-des-volcans-d-auvergne/): Hike near Égliseneuve-d'Entraigues, France — 207 km, +8,971 m ascent, high point 1,829 m, 8 days, one-way
+- [Crossing the Chartreuse](https://www.gpxmap3d.com/gpx/traversee-de-la-chartreuse/): Mountain hike near Saint-Pierre-d'Entremont, France — 56 km, +4,365 m ascent, high point 2,048 m, 2 days, one-way
+- [Crossing the Chartreuse Highlands](https://www.gpxmap3d.com/gpx/traversee-des-hauts-de-chartreuse/): Mountain hike near Saint-Pierre-d'Entremont, France — 28 km, +2,756 m ascent, high point 2,018 m, one-way
+- [Crossing the Drôme](https://www.gpxmap3d.com/gpx/traversee-de-la-drome/): Hike near Valdoule, France — 111 km, +5,161 m ascent, high point 1,482 m, 4 days, one-way
+- [Crossing the Vanoise](https://www.gpxmap3d.com/gpx/traversee-de-la-vanoise/): Mountain hike near Pralognan-la-Vanoise, France — 79 km, +5,609 m ascent, high point 2,742 m, 3 days, one-way
+- [Crozon Peninsula Loop](https://www.gpxmap3d.com/gpx/tour-de-la-presqu-ile-de-crozon/): Hike near Paroisse Sainte-Marie-en-Pays-de-Crozon, France — 137 km, +4,514 m ascent, high point 114 m, 5 days, one-way
+- [Dévoluy Circuit](https://www.gpxmap3d.com/gpx/tour-du-devoluy/): Mountain hike near Le Dévoluy, France — 79 km, +4,531 m ascent, high point 2,093 m, 3 days, loop
+- [Dômes de Miage Traverse](https://www.gpxmap3d.com/gpx/traversee-des-domes-de-miage/): Mountain hike near Les Contamines-Montjoie, France — 29 km, +3,242 m ascent, high point 3,659 m, loop
+- [Écrins National Park](https://www.gpxmap3d.com/gpx/ecrins-national-park/): Mountain hike near Les Deux Alpes, France — 36 km, +4,626 m ascent, high point 2,578 m, 3 days, loop
+- [EuroVelo 17 – ViaRhôna from Bellegarde to Lyon](https://www.gpxmap3d.com/gpx/eurovelo-17-viarhona-from-bellegarde-to-lyon/): Cycling near Vertrieu, France — 245 km, +1,175 m ascent, high point 536 m, one-way
+- [Figeac Loop](https://www.gpxmap3d.com/gpx/boucle-de-figeac/): Cycling near Grèzes, France — 144 km, +1,807 m ascent, high point 573 m, loop
+- [Fiz Circuit](https://www.gpxmap3d.com/gpx/tour-des-fiz/): Mountain hike near Sixt-Fer-à-Cheval, France — 37 km, +3,298 m ascent, high point 2,330 m, loop
+- [Font Sancte Peaks Circuit](https://www.gpxmap3d.com/gpx/tour-des-pics-de-la-font-sancte/): Mountain hike near Vars, France — 34 km, +3,669 m ascent, high point 2,892 m, loop
+- [Forez Mountains](https://www.gpxmap3d.com/gpx/monts-du-forez/): Hike near Vertolaye, France — 34 km, +1,633 m ascent, high point 1,614 m, 2 days, loop
+- [From Fouzilhac to Labastide Puylaurent](https://www.gpxmap3d.com/gpx/from-fouzilhac-to-labastide-puylaurent/): Hike near Luc, France — 25 km, +695 m ascent, high point 1,485 m, one-way
+- [From Gourette to Gavarnie in the Pyrenees](https://www.gpxmap3d.com/gpx/from-gourette-to-gavarnie-in-the-pyrenees/): Mountain hike near Arrens-Marsous, France — 102 km, +8,932 m ascent, high point 2,729 m, 4 days, one-way
+- [From Monistrol d'Allier to Pourcheresse](https://www.gpxmap3d.com/gpx/from-monistrol-d-allier-to-pourcheresse/): Hike near Saint-Préjet-d'Allier, France — 20 km, +1,131 m ascent, high point 1,035 m, one-way
+- [From Montbéliard to L'Isle-sur-le-Doubs](https://www.gpxmap3d.com/gpx/from-montbeliard-to-l-isle-sur-le-doubs/): Cycling near Amagney, France — 150 km, +1,370 m ascent, high point 327 m, one-way
+- [From Pont-de-la-Chaux to Saint-Claude](https://www.gpxmap3d.com/gpx/from-pont-de-la-chaux-to-saint-claude/): Hike near Hauts de Bienne, France — 112 km, +3,856 m ascent, high point 1,396 m, 5 days, one-way
+- [From Pourcheresse to Saint Haon](https://www.gpxmap3d.com/gpx/from-pourcheresse-to-saint-haon/): Hike near Saint-Christophe-d'Allier, France — 19 km, +703 m ascent, high point 1,071 m, one-way
+- [From Pradelles to Fouzilhac](https://www.gpxmap3d.com/gpx/from-pradelles-to-fouzilhac/): Hike near Langogne, France — 22 km, +696 m ascent, high point 1,203 m, one-way
+- [From Prades to Saugues](https://www.gpxmap3d.com/gpx/from-prades-to-saugues/): Hike near Cubelles, France — 17 km, +853 m ascent, high point 1,018 m, one-way
+- [From Puy de Dôme to the Sancy massif](https://www.gpxmap3d.com/gpx/from-puy-de-dome-to-the-sancy-massif/): Mountain hike near Vernines, France — 98 km, +3,498 m ascent, high point 1,828 m, 4 days, one-way
+- [From Saint Haon to Pradelles](https://www.gpxmap3d.com/gpx/from-saint-haon-to-pradelles/): Hike near Rauret, France — 21 km, +655 m ascent, high point 1,223 m, one-way
+- [From the Pyrenees to the Alps](https://www.gpxmap3d.com/gpx/from-the-pyrenees-to-the-alps/): Hike near France — 1,092 km, +39,452 m ascent, high point 2,662 m, 44 days, one-way
+- [From the Sancy massif to the Cantal volcano](https://www.gpxmap3d.com/gpx/from-the-sancy-massif-to-the-cantal-volcano/): Hike near Saint-Bonnet-de-Condat, France — 124 km, +5,474 m ascent, high point 1,828 m, 5 days, one-way
+- [GR 10 from Aulus les Bains to Bagnère de Luchon](https://www.gpxmap3d.com/gpx/gr-10-from-aulus-les-bains-to-bagnere-de-luchon/): Hike near Couflens, France — 232 km, +17,907 m ascent, high point 2,374 m, 9 days, one-way
+- [GR 10 from Cauterets to Banyuls-sur-Mer](https://www.gpxmap3d.com/gpx/gr-10-from-cauterets-to-banyuls-sur-mer/): Mountain hike near Auzat, France — 596 km, +43,221 m ascent, high point 2,731 m, 24 days, one-way
+- [GR 30 Auvergne Lakes Loop](https://www.gpxmap3d.com/gpx/gr-30-tour-des-lacs-d-auvergne/): Mountain hike near Chambon-sur-Lac, France — 169 km, +6,026 m ascent, high point 1,845 m, 7 days, one-way
+- [GR 34 from Brest to Douarnenez](https://www.gpxmap3d.com/gpx/gr-34-from-brest-to-douarnenez/): Hike near Telgruc-sur-Mer, France — 122 km, +3,699 m ascent, high point 328 m, 5 days, one-way
+- [GR 34 from Lannion to Morlaix](https://www.gpxmap3d.com/gpx/gr-34-from-lannion-to-morlaix/): Hike near Guimaëc, France — 89 km, +2,268 m ascent, high point 108 m, 4 days, one-way
+- [GR 34 from Mont-Saint-Michel to Saint-Brieuc](https://www.gpxmap3d.com/gpx/gr-34-from-mont-saint-michel-to-saint-brieuc/): Hike near Lancieux, France — 246 km, +4,617 m ascent, high point 98 m, 10 days, one-way
+- [GR 34 from Morlaix to Plouguerneau](https://www.gpxmap3d.com/gpx/gr-34-from-morlaix-to-plouguerneau/): Hike near Plounévez-Lochrist, France — 155 km, +2,644 m ascent, high point 85 m, 6 days, one-way
+- [GR 34 from Plouguerneau to Brest](https://www.gpxmap3d.com/gpx/gr-34-from-plouguerneau-to-brest/): Hike near Lanrivoaré, France — 138 km, +2,882 m ascent, high point 66 m, 6 days, one-way
+- [GR 34 on the Goëlo coast](https://www.gpxmap3d.com/gpx/gr-34-on-the-goelo-coast/): Hike near Plouha, France — 101 km, +3,646 m ascent, high point 99 m, 4 days, one-way
+- [GR 34 Trégor and the Pink Granite Coast](https://www.gpxmap3d.com/gpx/gr-34-le-pays-de-tregor-et-la-cote-de-granit-rose/): Hike near Camlez, France — 121 km, +1,828 m ascent, high point 69 m, 5 days, one-way
+- [GR 367, Cathar Trail](https://www.gpxmap3d.com/gpx/gr-367-cathar-trail/): Hike near Rennes-les-Bains, France — 245 km, +9,846 m ascent, high point 1,351 m, 10 days, one-way
+- [GR 4 Crossing the Margeride](https://www.gpxmap3d.com/gpx/gr-4-traversee-de-la-margeride/): Hike near Grandrieu, France — 76 km, +1,911 m ascent, high point 1,419 m, 3 days, one-way
+- [GR 4 from Grasse to Manosque](https://www.gpxmap3d.com/gpx/gr-4-from-grasse-to-manosque/): Hike near Rougon, France — 238 km, +14,876 m ascent, high point 1,630 m, 10 days, one-way
+- [GR 400 in the Cantal](https://www.gpxmap3d.com/gpx/gr-400-in-the-cantal/): Hike near Mandailles, France — 93 km, +5,120 m ascent, high point 1,862 m, 5 days, loop
+- [GR 441 Chaîne des Puys](https://www.gpxmap3d.com/gpx/gr-441-chaine-des-puys/): Hike near Orcines, France — 50 km, +2,996 m ascent, high point 1,504 m, 3 days, one-way
+- [GR 51, from Marseille to Nice](https://www.gpxmap3d.com/gpx/gr-51-from-marseille-to-nice/): Mountain hike near Lorgues, France — 414 km, +17,500 m ascent, high point 1,075 m, 17 days, one-way
+- [GR 53 in the Vosges](https://www.gpxmap3d.com/gpx/gr-53-in-the-vosges/): Hike near Gumbrechtshoffen, France — 103 km, +4,111 m ascent, high point 578 m, 4 days, one-way
+- [GR 69 La Routo](https://www.gpxmap3d.com/gpx/gr-69-la-routo/): Hike near Jausiers, France — 35 km, +2,280 m ascent, high point 2,098 m, one-way
+- [GR 7 Crossing of the Massif Central via the Parks](https://www.gpxmap3d.com/gpx/gr-7-crossing-of-the-massif-central-via-the-parks/): Mountain hike near Saint-Alban-sur-Limagnole, France — 772 km, +29,360 m ascent, high point 1,573 m, 31 days, one-way
+- [Grand Traverse of the Auvergne Volcanoes](https://www.gpxmap3d.com/gpx/grande-traversee-des-volcans-d-auvergne/): Hike near Égliseneuve-d'Entraigues, France — 237 km, +11,255 m ascent, high point 1,877 m, 9 days, one-way
+- [Grande Casse Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-grande-casse/): Mountain hike near Champagny-en-Vanoise, France — 57 km, +3,503 m ascent, high point 2,745 m, 2 days, loop
+- [Grande Traversée de la Creuse (North Loop)](https://www.gpxmap3d.com/gpx/grande-traversee-de-la-creuse-north-loop/): Cycling near Saint-Vaury, France — 263 km, +5,741 m ascent, high point 679 m, loop
+- [GRP Between Two Lakes, Avène – Salagou](https://www.gpxmap3d.com/gpx/grp-entre-deux-lacs-avene-salagou/): Mountain hike near Lunas-les-Châteaux, France — 89 km, +2,898 m ascent, high point 753 m, 4 days, one-way
+- [GTMC in Lozère](https://www.gpxmap3d.com/gpx/gtmc-in-lozere/): Cycling near Allenc, France — 158 km, +4,222 m ascent, high point 1,561 m, one-way
+- [Haut Jura from Foncine-Le-Haut to Lac de Chalain](https://www.gpxmap3d.com/gpx/haut-jura-from-foncine-le-haut-to-lac-de-chalain/): Hike near Entre-Deux-Monts, France — 40 km, +1,238 m ascent, high point 1,060 m, 2 days, one-way
+- [High peaks of the Southern Aravis via the ridges](https://www.gpxmap3d.com/gpx/high-peaks-of-the-southern-aravis-via-the-ridges/): Mountain hike near Manigod, France — 38 km, +3,162 m ascent, high point 2,487 m, 2 days, loop
+- [Hike around Monte Viso](https://www.gpxmap3d.com/gpx/hike-around-monte-viso/): Hike near Abriès-Ristolas, France — 17 km, +1,481 m ascent, high point 3,049 m, loop
+- [Hike in the Haut-Giffre](https://www.gpxmap3d.com/gpx/hike-in-the-haut-giffre/): Hike near Sixt-Fer-à-Cheval, France — 20 km, +1,601 m ascent, high point 2,277 m, one-way
+- [In the Aube around Troyes](https://www.gpxmap3d.com/gpx/in-the-aube-around-troyes/): Cycling near Mesnil-Saint-Loup, France — 206 km, +1,486 m ascent, high point 281 m, loop
+- [In the Causses du Quercy](https://www.gpxmap3d.com/gpx/in-the-causses-du-quercy/): Hike near Esclauzels, France — 73 km, +1,849 m ascent, high point 377 m, 4 days, one-way
+- [In the Shadow of Vignemale](https://www.gpxmap3d.com/gpx/in-the-shadow-of-vignemale/): Mountain hike near Cauterets, France — 40 km, +3,562 m ascent, high point 2,620 m, 2 days, loop
+- [Jura Escape from Arbois to Lons-le-Saunier](https://www.gpxmap3d.com/gpx/jura-escape-from-arbois-to-lons-le-saunier/): Hike near Le Fied, France — 82 km, +3,441 m ascent, high point 580 m, 3 days, one-way
+- [Jura on the Bricotte and small smuggling trail](https://www.gpxmap3d.com/gpx/jura-on-the-bricotte-and-small-smuggling-trail/): Hike near Charquemont, France — 78 km, +3,233 m ascent, high point 1,036 m, 3 days, loop
+- [Jura Traverse on Nordic Backcountry Skis](https://www.gpxmap3d.com/gpx/jura-traverse-on-nordic-backcountry-skis/): Route near Prémanon, France — 76 km, +2,043 m ascent, high point 1,506 m, 3 days, one-way
+- [L’Échappée Jurassienne](https://www.gpxmap3d.com/gpx/l-echappee-jurassienne/): Hike near Monnet-la-Ville, France — 294 km, +11,603 m ascent, high point 1,488 m, 12 days, one-way
+- [La Hague Loop](https://www.gpxmap3d.com/gpx/tour-de-la-hague/): Hike near La Hague, France — 115 km, +2,750 m ascent, high point 169 m, 5 days, loop
+- [La Réunion – Mafate, Cilaos and Piton des Neiges](https://www.gpxmap3d.com/gpx/la-reunion-mafate-cilaos-and-piton-des-neiges/): Mountain hike near France — 79 km, +5,695 m ascent, high point 3,054 m, 3 days, one-way
+- [La Ruchère – Saint-Pierre de Chartreuse](https://www.gpxmap3d.com/gpx/la-ruchere-saint-pierre-de-chartreuse/): Hike near Saint-Pierre-de-Chartreuse, France — 16 km, +872 m ascent, high point 1,618 m, one-way
+- [La Vélobuissonnière from Alençon to Saumur](https://www.gpxmap3d.com/gpx/la-velobuissonniere-from-alencon-to-saumur/): Cycling near Cérans-Foulletourte, France — 247 km, +1,997 m ascent, high point 227 m, one-way
+- [Lake Annecy Loop](https://www.gpxmap3d.com/gpx/tour-du-lac-d-annecy/): Mountain hike near Duingt, France — 85 km, +4,867 m ascent, high point 1,687 m, 3 days, loop
+- [Lake Annecy Loop](https://www.gpxmap3d.com/gpx/tour-du-lac-d-annecy-talloires-montmin/): Kayak near Talloires-Montmin, France — 34 km, high point 454 m, loop
+- [Mare a Mare Sud](https://www.gpxmap3d.com/gpx/mare-a-mare-sud/): Mountain hike near Levie, France — 78 km, +4,327 m ascent, high point 1,174 m, 3 days, one-way
+- [Mare e Monti Nord](https://www.gpxmap3d.com/gpx/mare-e-monti-nord/): Mountain hike near Serriera, France — 111 km, +6,749 m ascent, high point 1,220 m, 4 days, one-way
+- [Mare e Monti Sud](https://www.gpxmap3d.com/gpx/mare-e-monti-sud/): Mountain hike near Cognocoli-Monticchi, France — 67 km, +3,374 m ascent, high point 887 m, 3 days, one-way
+- [Marignana – E Case](https://www.gpxmap3d.com/gpx/marignana-e-case/): Hike near Marignana, France — 18 km, +936 m ascent, high point 1,109 m, one-way
+- [Massif des Ocres through the Luberon](https://www.gpxmap3d.com/gpx/massif-des-ocres-through-the-luberon/): Hike near Saint-Saturnin-lès-Apt, France — 54 km, +1,630 m ascent, high point 692 m, 2 days, one-way
+- [Mont Julioz Circuit](https://www.gpxmap3d.com/gpx/tour-du-mont-julioz/): Mountain hike near Doucy-en-Bauges, France — 35 km, +1,992 m ascent, high point 1,478 m, loop
+- [Mont Pourri Circuit](https://www.gpxmap3d.com/gpx/tour-du-mont-pourri/): Mountain hike near Villaroger, France — 36 km, +2,761 m ascent, high point 2,707 m, loop
+- [Morvan from Vézelay to Marigny-l’Eglise](https://www.gpxmap3d.com/gpx/morvan-from-vezelay-to-marigny-l-eglise/): Hike near Saint-André-en-Morvan, France — 31 km, +1,094 m ascent, high point 451 m, one-way
+- [Moucherotte Circuit](https://www.gpxmap3d.com/gpx/tour-du-moucherotte/): Mountain hike near Lans-en-Vercors, France — 24 km, +2,485 m ascent, high point 1,959 m, loop
+- [Mourre de Chanier Grand Loop in the Verdon](https://www.gpxmap3d.com/gpx/grand-tour-du-mourre-de-chanier-dans-le-verdon/): Hike near Rougon, France — 73 km, +6,100 m ascent, high point 1,885 m, 3 days, loop
+- [Néouvielle](https://www.gpxmap3d.com/gpx/neouvielle/): Mountain hike near Vielle-Aure, France — 22 km, +1,648 m ascent, high point 2,504 m, 3 days, loop
+- [Northern Vosges](https://www.gpxmap3d.com/gpx/vosges-du-nord/): Hike near Altorf, France — 212 km, +6,669 m ascent, high point 971 m, 8 days, one-way
+- [On the Crests of Pilat](https://www.gpxmap3d.com/gpx/on-the-crests-of-pilat/): Hike near Doizieux, France — 26 km, +1,415 m ascent, high point 1,420 m, 2 days, loop
+- [On the Heights of Vanoise](https://www.gpxmap3d.com/gpx/on-the-heights-of-vanoise/): Mountain hike near Champagny-en-Vanoise, France — 47 km, +3,743 m ascent, high point 2,619 m, 5 days, one-way
+- [On the High Plateaus of Vercors](https://www.gpxmap3d.com/gpx/on-the-high-plateaus-of-vercors/): Mountain hike near Chichilianne, France — 49 km, +2,469 m ascent, high point 2,318 m, 3 days, loop
+- [On the Ridges of Pilat](https://www.gpxmap3d.com/gpx/on-the-ridges-of-pilat/): Hike near Doizieux, France — 19 km, +1,031 m ascent, high point 1,425 m, 2 days, loop
+- [On the ridges of the Luberon massif](https://www.gpxmap3d.com/gpx/on-the-ridges-of-the-luberon-massif/): Hike near Bonnieux, France — 93 km, +3,157 m ascent, high point 1,119 m, 4 days, one-way
+- [On the Trail of the Master Pipers](https://www.gpxmap3d.com/gpx/on-the-path-of-the-bell-masters/): Hike near Saint-Saturnin, France — 192 km, +2,814 m ascent, high point 499 m, 8 days, loop
+- [Paddling Down the Leyre](https://www.gpxmap3d.com/gpx/descente-de-la-leyre/): Kayak near France — 97 km, high point 65 m, 4 days, one-way
+- [Paddling the Rhône from Bellegarde to Aix-Les-Bains](https://www.gpxmap3d.com/gpx/paddling-the-rhone-from-bellegarde-to-aix-les-bains/): Kayak near Motz, France — 59 km, high point 338 m, 2 days, one-way
+- [Passes and Hillsides, Arcachon to Luchon](https://www.gpxmap3d.com/gpx/from-the-hills-and-slopes-of-arcachon-to-luchon/): Cycling near Buanes, France — 524 km, +9,625 m ascent, high point 2,118 m, one-way
+- [Pays Roannais and the Loire Gorges](https://www.gpxmap3d.com/gpx/pays-roannais-and-the-loire-gorges/): Hike near Vézelin-sur-Loire, France — 37 km, +1,545 m ascent, high point 529 m, 2 days, loop
+- [Pérics Circuit](https://www.gpxmap3d.com/gpx/tour-des-perics/): Mountain hike near Angoustrine-Villeneuve-des-Escaldes, France — 49 km, +3,124 m ascent, high point 2,602 m, 2 days, loop
+- [Pic du Maubermé Circuit](https://www.gpxmap3d.com/gpx/tour-du-pic-du-mauberme/): Mountain hike near Sentein, France — 29 km, +2,530 m ascent, high point 2,869 m, loop
+- [Pic du Midi d'Ossau Grand Loop](https://www.gpxmap3d.com/gpx/grand-tour-du-pic-du-midi-d-ossau/): Mountain hike near Laruns, France — 62 km, +4,689 m ascent, high point 2,610 m, 2 days, one-way
+- [Pink Granite Coast Loop](https://www.gpxmap3d.com/gpx/boucle-de-la-cote-de-granit-rose/): Hike near Pleumeur-Bodou, France — 74 km, +1,617 m ascent, high point 104 m, 3 days, one-way
+- [Pointe des Cerces Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-pointe-des-cerces/): Mountain hike near Névache, France — 26 km, +1,596 m ascent, high point 2,640 m, loop
+- [Pointe des Cerces Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-pointe-des-cerces-nevache/): Mountain hike near Névache, France — 17 km, +1,188 m ascent, high point 2,774 m, loop
+- [Pyrenean High Route](https://www.gpxmap3d.com/gpx/pyrenean-high-route/): Mountain hike near Saint-Béat-Lez, France — 767 km, +43,767 m ascent, high point 2,972 m, 31 days, one-way
+- [Pyrenean High Route (HRP) – part 1 – Eastern Pyrenees](https://www.gpxmap3d.com/gpx/pyrenean-high-route-hrp-part-1-eastern-pyrenees/): Mountain hike near Casteil, France — 195 km, +10,163 m ascent, high point 2,904 m, 8 days, one-way
+- [Pyrenean High Route (HRP) part 4 – Pyrenees National Park](https://www.gpxmap3d.com/gpx/pyrenean-high-route-hrp-part-4-pyrenees-national-park/): Mountain hike near Sallent de Gállego, France — 183 km, +11,714 m ascent, high point 2,728 m, 7 days, one-way
+- [Pyrenean High Route (HRP) part 5 – Pyrénées-Atlantiques](https://www.gpxmap3d.com/gpx/pyrenean-high-route-hrp-part-5-pyrenees-atlantiques/): Mountain hike near Lasse, France — 167 km, +7,092 m ascent, high point 2,013 m, 7 days, one-way
+- [Queyras](https://www.gpxmap3d.com/gpx/queyras/): Cycling near Molines-en-Queyras, France — 82 km, +5,132 m ascent, high point 2,906 m, loop
+- [Queyras](https://www.gpxmap3d.com/gpx/queyras-arvieux/): Cycling near Arvieux, France — 20 km, +1,709 m ascent, high point 2,498 m, loop
+- [Saint-Pierre de Chartreuse to Sappey](https://www.gpxmap3d.com/gpx/saint-pierre-de-chartreuse-to-sappey/): Hike near Saint-Pierre-de-Chartreuse, France — 20 km, +1,377 m ascent, high point 1,860 m, one-way
+- [Sappey – Saint-Pierre de Chartreuse](https://www.gpxmap3d.com/gpx/sappey-saint-pierre-de-chartreuse/): Hike near Saint-Pierre-de-Chartreuse, France — 17 km, +1,063 m ascent, high point 1,589 m, one-way
+- [Southern Traverse of the Belledonne Massif](https://www.gpxmap3d.com/gpx/southern-traverse-of-the-belledonne-massif/): Mountain hike near Allemond, France — 47 km, +3,792 m ascent, high point 2,664 m, 2 days, one-way
+- [Steven Run, Cévennes](https://www.gpxmap3d.com/gpx/steven-run-cevennes/): Hike near La Bastide-Puylaurent, France — 271 km, +10,789 m ascent, high point 1,734 m, 7 days, one-way
+- [Tête de la Cassille Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-tete-de-la-cassille/): Mountain hike near Névache, France — 23 km, +1,674 m ascent, high point 2,773 m, loop
+- [Tête Noire Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-tete-noire/): Mountain hike near Le Monêtier-les-Bains, France — 30 km, +2,125 m ascent, high point 2,678 m, loop
+- [The 14 1300s of the Vosges](https://www.gpxmap3d.com/gpx/the-14-1300s-of-the-vosges/): Mountain hike near Linthal, France — 101 km, +4,923 m ascent, high point 1,424 m, 4 days, one-way
+- [The 3 Béarn valleys](https://www.gpxmap3d.com/gpx/the-3-bearn-valleys/): Mountain hike near Cette-Eygun, France — 97 km, +8,405 m ascent, high point 2,496 m, 4 days, one-way
+- [The Ariège and Aude greenways](https://www.gpxmap3d.com/gpx/the-ariege-and-aude-greenways/): Cycling near Le Mas-d'Azil, France — 320 km, +2,448 m ascent, high point 1,111 m, one-way
+- [The Golden Stone Villages of Beaujolais](https://www.gpxmap3d.com/gpx/the-golden-stone-villages-of-beaujolais/): Hike near Ville-sur-Jarnioux, France — 35 km, +1,196 m ascent, high point 706 m, loop
+- [The Great Revermont Tour](https://www.gpxmap3d.com/gpx/the-great-revermont-tour/): Mountain hike near Val-Suran, France — 191 km, +6,432 m ascent, high point 661 m, 8 days, loop
+- [The Great Tour of the Valserine](https://www.gpxmap3d.com/gpx/the-great-tour-of-the-valserine/): Hike near Chézery, France — 98 km, +4,791 m ascent, high point 1,706 m, 4 days, loop
+- [The High Jura](https://www.gpxmap3d.com/gpx/le-haut-jura/): Hike near Gex, France — 225 km, +7,477 m ascent, high point 1,449 m, 9 days, one-way
+- [The Loire from Nevers to Orléans](https://www.gpxmap3d.com/gpx/the-loire-from-nevers-to-orleans/): Kayak near Oizon, France — 181 km, high point 159 m, 7 days, one-way
+- [The Loire Gorges around Lake Grangent](https://www.gpxmap3d.com/gpx/the-loire-gorges-around-lake-grangent/): Hike near Chambles, France — 30 km, +1,313 m ascent, high point 746 m, loop
+- [The Meuse, EuroVelo 19](https://www.gpxmap3d.com/gpx/la-meuse-eurovelo-19/): Cycling near Nubécourt, France — 387 km, +4,318 m ascent, high point 431 m, one-way
+- [The Tour of Chartreuse (GR de Pays)](https://www.gpxmap3d.com/gpx/the-tour-of-chartreuse-gr-de-pays/): Mountain hike near Saint-Pierre-d'Entremont, France — 114 km, +6,137 m ascent, high point 1,883 m, 5 days, loop
+- [The Tour of Vieux Chaillol](https://www.gpxmap3d.com/gpx/the-tour-of-vieux-chaillol/): Mountain hike near La Chapelle-en-Valgaudémar, France — 80 km, +5,189 m ascent, high point 2,671 m, 3 days, one-way
+- [The VéloWestNormandy from the D-Day Landing Beaches to Mont-Saint-Michel](https://www.gpxmap3d.com/gpx/the-velowestnormandy-from-the-d-day-landing-beaches-to-mont-saint/): Cycling near Tessy-Bocage, France — 233 km, +2,428 m ascent, high point 310 m, one-way
+- [The ViaRhôna between Seyssel and Lyon](https://www.gpxmap3d.com/gpx/the-viarhona-between-seyssel-and-lyon/): Cycling near Charette, France — 197 km, +3,905 m ascent, high point 307 m, one-way
+- [Tour Belle-Ile en mer, Houat, Hoedic by sea kayak](https://www.gpxmap3d.com/gpx/tour-belle-ile-en-mer-houat-hoedic-by-sea-kayak/): Kayak near France — 112 km, high point 8 m, 4 days, loop
+- [Tour de la Côte de Granit Rose (Tro Breizh, GR 34 and GR 34A)](https://www.gpxmap3d.com/gpx/tour-de-la-cote-de-granit-rose-tro-breizh-gr-34-and-gr-34a/): Hike near Ploulec'h, France — 105 km, +2,397 m ascent, high point 139 m, 4 days, one-way
+- [Tour des Dents Blanches](https://www.gpxmap3d.com/gpx/tour-des-dents-blanches/): Mountain hike near Sixt-Fer-à-Cheval, France — 64 km, +5,520 m ascent, high point 2,531 m, 3 days, loop
+- [Tour des Écrins](https://www.gpxmap3d.com/gpx/tour-des-ecrins/): Mountain hike near Saint-Christophe-en-Oisans, France — 167 km, +15,947 m ascent, high point 2,798 m, 7 days, loop
+- [Tour du Mont Ventoux via the summit](https://www.gpxmap3d.com/gpx/tour-du-mont-ventoux-via-the-summit/): Mountain hike near Aurel, France — 60 km, +2,810 m ascent, high point 1,907 m, 2 days, loop
+- [Tour du Mont-Blanc — Arpette Window Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-arpette-window-variant/): Hike near France — 9.3 km, +1,073 m ascent, high point 2,629 m, one-way
+- [Tour du Mont-Blanc — Col de Tricot Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-col-de-tricot-variant/): Hike near France — 13 km, +947 m ascent, high point 2,120 m, one-way
+- [Tour du Mont-Blanc — Col des Fours Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-col-des-fours-variant/): Hike near France — 6.4 km, +234 m ascent, high point 2,657 m, one-way
+- [Tour du Mont-Blanc — Grands Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-grands-variant/): Hike near France — 8.7 km, +1,215 m ascent, high point 2,213 m, one-way
+- [Tour du Mont-Blanc — Main Route](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-main-route/): Hike near France — 160 km, +12,019 m ascent, high point 2,520 m, 11 days, loop
+- [Tour du Mont-Blanc — Tête Bernarda Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-tete-bernarda-variant/): Hike near France — 13 km, +792 m ascent, high point 2,541 m, one-way
+- [Tour du Mont-Blanc — Tour Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-tour-variant/): Hike near France — 5.8 km, +846 m ascent, high point 2,202 m, one-way
+- [Tour du Mont-Blanc — Vallorcine Variant](https://www.gpxmap3d.com/gpx/tour-du-mont-blanc-vallorcine-variant/): Hike near France — 14 km, +1,147 m ascent, high point 2,075 m, one-way
+- [Tour du Pic du Midi d'Ossau (alternative route)](https://www.gpxmap3d.com/gpx/tour-du-pic-du-midi-d-ossau-alternative-route/): Mountain hike near Laruns, France — 35 km, +3,314 m ascent, high point 2,767 m, 3 days, loop
+- [Tour du Queyras (GR 58)](https://www.gpxmap3d.com/gpx/tour-du-queyras-gr-58/): Mountain hike near Château-Ville-Vieille, France — 102 km, +7,925 m ascent, high point 2,883 m, 4 days, loop
+- [Tour of the Ayous Lakes and the Pic du Midi d'Ossau](https://www.gpxmap3d.com/gpx/tour-of-the-ayous-lakes-and-the-pic-du-midi-d-ossau/): Mountain hike near Laruns, France — 21 km, +1,661 m ascent, high point 2,316 m, loop
+- [Tour of the Manche, Normandy](https://www.gpxmap3d.com/gpx/le-tour-de-la-manche/): Cycling near La Meauffe, France — 456 km, +5,135 m ascent, high point 179 m, one-way
+- [Traverse of the Vosges Ballons](https://www.gpxmap3d.com/gpx/traverse-of-the-vosges-ballons/): Mountain hike near Husseren-Wesserling, France — 88 km, +3,701 m ascent, high point 1,305 m, 4 days, one-way
+- [Traversée de la Chartreuse from Chambéry to Grenoble](https://www.gpxmap3d.com/gpx/traversee-de-la-chartreuse-from-chambery-to-grenoble/): Hike near Entremont-le-Vieux, France — 35 km, +2,703 m ascent, high point 1,742 m, 2 days, one-way
+- [Traversée de la Chartreuse from Chambéry to Grenoble](https://www.gpxmap3d.com/gpx/traversee-de-la-chartreuse-from-chambery-to-le-sappey-en-chartreuse/): Hike near Le Sappey-en-Chartreuse, France — 30 km, +1,188 m ascent, high point 2,062 m, 2 days, one-way
+- [Traversée des Alpes from Modane to Menton](https://www.gpxmap3d.com/gpx/traversee-des-alpes-from-modane-to-menton/): Mountain hike near Prazzo, France — 302 km, +20,037 m ascent, high point 2,849 m, 12 days, one-way
+- [Ubaye](https://www.gpxmap3d.com/gpx/ubaye/): Mountain hike near Saint-Paul-sur-Ubaye, France — 45 km, +4,264 m ascent, high point 2,428 m, 3 days, loop
+- [Upper Beaujolais Loop](https://www.gpxmap3d.com/gpx/tour-du-haut-beaujolais/): Mountain hike near Deux-Grosnes, France — 60 km, +2,020 m ascent, high point 836 m, 2 days, loop
+- [Upper Dordogne Valley](https://www.gpxmap3d.com/gpx/upper-dordogne-valley/): Hike near Latronche, France — 211 km, +12,802 m ascent, high point 787 m, 8 days, one-way
+- [Upper Truyère Valley](https://www.gpxmap3d.com/gpx/vallee-de-la-haute-truyere/): Hike near Val d'Arcomie, France — 69 km, +2,296 m ascent, high point 1,003 m, 3 days, loop
+- [Ushant Island Loop](https://www.gpxmap3d.com/gpx/tour-de-l-ile-d-ouessant/): Hike near Ouessant, France — 33 km, +569 m ascent, high point 63 m, loop
+- [Vaccarès Lagoon Loop](https://www.gpxmap3d.com/gpx/tour-de-l-etang-de-vaccares/): Cycling near France — 102 km, +377 m ascent, high point 4 m, loop
+- [Val d’Arly](https://www.gpxmap3d.com/gpx/val-d-arly/): Cycling near Notre-Dame-de-Bellecombe, France — 30 km, +2,281 m ascent, high point 1,908 m, loop
+- [Val de Sioule Regional GR](https://www.gpxmap3d.com/gpx/gr-de-pays-du-val-de-sioule/): Hike near Sussat, France — 76 km, +1,920 m ascent, high point 572 m, 3 days, loop
+- [Vallaisonnay Circuit](https://www.gpxmap3d.com/gpx/tour-de-la-vallaisonnay/): Hike near Champagny-en-Vanoise, France — 32 km, +1,820 m ascent, high point 2,667 m, loop
+- [Valromey Balcony Trails Loop](https://www.gpxmap3d.com/gpx/tour-des-balcons-du-valromey/): Mountain hike near Haut Valromey, France — 80 km, +2,883 m ascent, high point 1,169 m, 3 days, loop
+- [Valserine Valley (Jura Mountains)](https://www.gpxmap3d.com/gpx/vallee-de-valserine-monts-du-jura/): Mountain hike near Septmoncel les Molunes, France — 15 km, +560 m ascent, high point 1,314 m, loop
+- [Vanoise Balcony Trails](https://www.gpxmap3d.com/gpx/balcons-de-la-vanoise/): Mountain hike near Pralognan-la-Vanoise, France — 49 km, +4,736 m ascent, high point 2,827 m, 5 days, loop
+- [Vanoise Glaciers Circuit](https://www.gpxmap3d.com/gpx/tour-des-glaciers-de-la-vanoise/): Mountain hike near Val-Cenis, France — 76 km, +4,402 m ascent, high point 2,766 m, 3 days, loop
+- [Vélomaritime Nord-Pas-de-Calais](https://www.gpxmap3d.com/gpx/velomaritime-nord-pas-de-calais/): Cycling near Ergny, France — 240 km, +1,900 m ascent, high point 130 m, one-way
+- [Vercors](https://www.gpxmap3d.com/gpx/le-vercors/): Hike near Château-Bernard, France — 96 km, +3,130 m ascent, high point 1,433 m, 4 days, one-way
+- [Vercors to Ventoux Trail Run](https://www.gpxmap3d.com/gpx/trail-du-vercors-au-ventoux/): Running near Bellecombe-Tarendol, France — 234 km, +11,420 m ascent, high point 1,973 m, 9 days, one-way
+- [Via Garona, GR 861 to Saint-Jacques-de-Compostelle](https://www.gpxmap3d.com/gpx/via-garona-gr-861-to-saint-jacques-de-compostelle/): Hike near Castelnau-Picampeau, France — 146 km, +3,079 m ascent, high point 589 m, 6 days, one-way
+
+### Spain
+
+- [Canaries Traversée de La Palma](https://www.gpxmap3d.com/gpx/canaries-traversee-de-la-palma/): Mountain hike near El Paso, Spain — 79 km, +6,622 m ascent, high point 2,345 m, 3 days, one-way
+- [Crossing Extremadura](https://www.gpxmap3d.com/gpx/traversee-de-l-estremadure/): Hike near Trujillo, Spain — 330 km, +5,806 m ascent, high point 887 m, 13 days, one-way
+- [Crossing of Andalusia](https://www.gpxmap3d.com/gpx/crossing-of-andalusia/): Hike near Estepa, Spain — 542 km, +13,046 m ascent, high point 1,082 m, 22 days, one-way
+- [El Cinquè Llac](https://www.gpxmap3d.com/gpx/el-cinque-llac/): Hike near Senterada, Spain — 107 km, +7,460 m ascent, high point 1,553 m, 4 days, loop
+- [From Girona to the Costa Brava](https://www.gpxmap3d.com/gpx/from-girona-to-the-costa-brava/): Hike near Riudaura, Spain — 82 km, +3,284 m ascent, high point 1,650 m, 3 days, one-way
+- [From Girona to the Costa Brava](https://www.gpxmap3d.com/gpx/from-girona-to-the-costa-brava-cistella/): Hike near Cistella, Spain — 37 km, +1,323 m ascent, high point 1,085 m, one-way
+- [From Girona to the Costa Brava](https://www.gpxmap3d.com/gpx/from-girona-to-the-costa-brava-pau/): Hike near Pau, Spain — 23 km, +750 m ascent, high point 551 m, one-way
+- [From Parzan to Benasque](https://www.gpxmap3d.com/gpx/from-parzan-to-benasque/): Hike near Aínsa, Spain — 61 km, +5,669 m ascent, high point 3,060 m, 4 days, one-way
+- [From the Col de la Pierre Saint Martin to the Col du Somport](https://www.gpxmap3d.com/gpx/from-the-col-de-la-pierre-saint-martin-to-the-col-du-somport/): Mountain hike near Accous, Spain — 54 km, +3,759 m ascent, high point 2,531 m, 3 days, one-way
+- [Grand Traverse of La Palma via the GR 131](https://www.gpxmap3d.com/gpx/grand-traverse-of-la-palma-via-the-gr-131/): Mountain hike near Los Llanos de Aridane, Spain — 66 km, +5,037 m ascent, high point 2,416 m, 3 days, one-way
+- [Great Crossing of Tenerife](https://www.gpxmap3d.com/gpx/great-crossing-of-tenerife/): Hike near Los Realejos, Spain — 144 km, +7,063 m ascent, high point 2,718 m, 6 days, one-way
+- [La Pirinexus on gravel](https://www.gpxmap3d.com/gpx/la-pirinexus-on-gravel/): Cycling near Porqueres, Spain — 369 km, +4,989 m ascent, high point 1,511 m, loop
+- [O Camiño dos Faros](https://www.gpxmap3d.com/gpx/o-camino-dos-faros/): Hike near Vimianzo, Spain — 186 km, +4,075 m ascent, high point 288 m, 7 days, one-way
+- [Paths of the Segarra and the Medieval Castles of the Sió](https://www.gpxmap3d.com/gpx/paths-of-the-segarra-and-the-medieval-castles-of-the-sio/): Cycling near Torrefeta i Florejacs, Spain — 93 km, +1,545 m ascent, high point 661 m, loop
+- [Pyrenean High Route (HRP) part 2 – Andorra, Pallars, Aran](https://www.gpxmap3d.com/gpx/pyrenean-high-route-hrp-part-2-andorra-pallars-aran/): Mountain hike near Lladorre, Spain — 147 km, +10,022 m ascent, high point 2,698 m, 6 days, one-way
+- [Pyrenean High Route (HRP) part 3 – High Pyrenees](https://www.gpxmap3d.com/gpx/pyrenean-high-route-hrp-part-3-high-pyrenees/): Mountain hike near Ribagorce, Spain — 75 km, +4,797 m ascent, high point 2,972 m, 3 days, one-way
+- [Pyrenees From Sallent de Gallego to Parzan](https://www.gpxmap3d.com/gpx/pyrenees-from-sallent-de-gallego-to-parzan/): Mountain hike near Gavarnie-Gèdre, Spain — 113 km, +8,141 m ascent, high point 3,280 m, 7 days, one-way
+- [Traverse of Castile and León](https://www.gpxmap3d.com/gpx/traverse-of-castile-and-leon/): Hike near Moreruela de los Infanzones, Spain — 341 km, +4,616 m ascent, high point 1,145 m, 14 days, one-way
+- [Traverse of Spain](https://www.gpxmap3d.com/gpx/traverse-of-spain/): Hike near Alcubilla de las Peñas, Spain — 1,516 km, +25,575 m ascent, high point 2,195 m, 61 days, one-way
+
+### Switzerland
+
+- [Along the Rhine, from Basel to Bregenz](https://www.gpxmap3d.com/gpx/along-the-rhine-from-basel-to-bregenz/): Hike near Flaach, Switzerland — 210 km, +3,089 m ascent, high point 619 m, 8 days, one-way
+- [EuroVelo 15, the Rhine Route](https://www.gpxmap3d.com/gpx/eurovelo-15-the-rhine-route/): Cycling near Switzerland — 1,513 km, +13,548 m ascent, high point 2,060 m, one-way
+- [EuroVelo 17 from Annecy to the source of the Rhône](https://www.gpxmap3d.com/gpx/eurovelo-17-from-annecy-to-the-source-of-the-rhone/): Cycling near Conthey, Switzerland — 410 km, +6,690 m ascent, high point 2,438 m, one-way
+- [From Chamonix to Zermatt](https://www.gpxmap3d.com/gpx/from-chamonix-to-zermatt/): Cycling near Mont-Noble, Switzerland — 98 km, +4,833 m ascent, high point 2,872 m, one-way
+- [Glacier Bike Tour between St-Moritz and Zermatt](https://www.gpxmap3d.com/gpx/glacier-bike-tour-between-st-moritz-and-zermatt/): Cycling near Chironico, Switzerland — 379 km, +10,157 m ascent, high point 2,429 m, one-way
+- [Grand Traverse of the Swiss Jura Crests (Jura Hohenweg)](https://www.gpxmap3d.com/gpx/grande-traversee-des-cretes-du-jura-suisse-jura-hohenweg/): Mountain hike near Rosshäusern, Switzerland — 320 km, +17,587 m ascent, high point 1,689 m, 13 days, one-way
+- [Grand Traverse of the Swiss Jura Crests (Jura Hohenweg)](https://www.gpxmap3d.com/gpx/grande-traversee-des-cretes-du-jura-suisse-arzier-le-muids/): Mountain hike near Arzier-Le Muids, Switzerland — 24 km, +926 m ascent, high point 1,572 m, one-way
+- [Grand Traverse of the Swiss Jura Crests (Jura Hohenweg)](https://www.gpxmap3d.com/gpx/grande-traversee-des-cretes-du-jura-suisse-cheserex/): Mountain hike near Chéserex, Switzerland — 23 km, +645 m ascent, high point 1,678 m, one-way
+- [Lake Geneva kayak tour](https://www.gpxmap3d.com/gpx/lake-geneva-kayak-tour/): Kayak near Féternes, Switzerland — 166 km, high point 381 m, 7 days, loop
+- [Neuchâtel, Biel and Murten Lakes Loop](https://www.gpxmap3d.com/gpx/tour-des-lacs-de-neuchatel-bienne-et-morat/): Cycling near Switzerland — 165 km, +737 m ascent, high point 520 m, loop
+- [Tour des Combins](https://www.gpxmap3d.com/gpx/tour-des-combins/): Mountain hike near Bourg-St-Pierre, Switzerland — 99 km, +6,456 m ascent, high point 2,915 m, 4 days, loop
+- [Tour des Dents du Midi](https://www.gpxmap3d.com/gpx/tour-des-dents-du-midi/): Mountain hike near Val-d'Illiez, Switzerland — 58 km, +4,751 m ascent, high point 2,509 m, 2 days, loop
+
+### Italy
+
+- [Around Mont Viso](https://www.gpxmap3d.com/gpx/around-mont-viso/): Hike near Bobbio Pellice, Italy — 16 km, +1,475 m ascent, high point 2,357 m, one-way
+- [Cinque Terre Traverse](https://www.gpxmap3d.com/gpx/cinque-terre-traverse/): Mountain hike near Riomaggiore, Italy — 46 km, +3,103 m ascent, high point 575 m, 2 days, one-way
+- [Cortina Dolomiti Ultra Trekking](https://www.gpxmap3d.com/gpx/cortina-dolomiti-ultra-trekking/): Hike near Cortina d'Ampezzo, Italy — 129 km, +7,989 m ascent, high point 2,451 m, 5 days, loop
+- [Dolomites Traverse](https://www.gpxmap3d.com/gpx/dolomites-traverse/): Mountain hike near Marèo - Enneberg - Marebbe, Italy — 107 km, +7,933 m ascent, high point 2,546 m, 4 days, one-way
+- [Gran Paradiso Massif](https://www.gpxmap3d.com/gpx/gran-paradiso-massif/): Mountain hike near Rhêmes-Notre-Dame, Italy — 84 km, +6,544 m ascent, high point 3,087 m, 3 days, loop
+- [Great Crossing of the Italian Dolomites](https://www.gpxmap3d.com/gpx/great-crossing-of-the-italian-dolomites/): Mountain hike near Badia - Abtei, Italy — 137 km, +9,940 m ascent, high point 2,958 m, 5 days, one-way
+- [Monte Rosa in the Ayas Valley](https://www.gpxmap3d.com/gpx/monte-rosa-in-the-ayas-valley/): Mountain hike near Brusson, Italy — 93 km, +6,124 m ascent, high point 2,335 m, 4 days, loop
+- [Northern Italy, from Tyrol to Friuli](https://www.gpxmap3d.com/gpx/northern-italy-from-tyrol-to-friuli/): Mountain hike near Maserada sul Piave, Italy — 420 km, +5,628 m ascent, high point 942 m, 17 days, one-way
+- [Northern Italy, from Tyrol to Friuli](https://www.gpxmap3d.com/gpx/northern-italy-from-tyrol-to-friuli-bedollo/): Mountain hike near Bedollo, Italy — 361 km, +23,349 m ascent, high point 2,800 m, 14 days, one-way
+- [Tour of Monte Rosa](https://www.gpxmap3d.com/gpx/tour-du-mont-rose/): Mountain hike near Zermatt, Italy — 163 km, +13,279 m ascent, high point 3,322 m, 7 days, loop
+- [TransDinarica from Montenegro to Italy](https://www.gpxmap3d.com/gpx/transdinarica-from-montenegro-to-italy/): Cycling near Italy — 2,130 km, +45,219 m ascent, high point 1,904 m, one-way
+- [Traverse of the Italian Alps from west to east](https://www.gpxmap3d.com/gpx/traverse-of-the-italian-alps-from-west-to-east/): Mountain hike near Bagnolo Mella, Italy — 1,224 km, +62,823 m ascent, high point 4,345 m, 49 days, one-way
+
+### United States
+
+- [Alaska Denali National Park](https://www.gpxmap3d.com/gpx/alaska-denali-national-park/): Hike near United States — 64 km, +1,101 m ascent, high point 1,488 m, 3 days, one-way
+- [Colorado Backcountry in Rocky Mountain National Park](https://www.gpxmap3d.com/gpx/colorado-backcountry-in-rocky-mountain-national-park/): Mountain hike near United States — 38 km, +1,496 m ascent, high point 3,729 m, 2 days, loop
+- [Colorado Backcountry in Rocky Mountain National Park](https://www.gpxmap3d.com/gpx/colorado-backcountry-in-rocky-mountain-bear-lake-bierstadt-trail/): Mountain hike near Bear Lake-Bierstadt Trail, United States — 35 km, +1,808 m ascent, high point 3,261 m, loop
+- [Pacific Crest Trail](https://www.gpxmap3d.com/gpx/pacific-crest-trail/): Hike near United States — 4,175 km, +223,979 m ascent, high point 4,001 m, 167 days, one-way
+- [Pacific Crest Trail – Northern California Section](https://www.gpxmap3d.com/gpx/pacific-crest-trail-northern-california-section/): Hike near United States — 987 km, +54,301 m ascent, high point 2,860 m, 39 days, one-way
+- [Pacific Crest Trail – Section Oregon](https://www.gpxmap3d.com/gpx/pacific-crest-trail-section-oregon/): Hike near United States — 671 km, +27,765 m ascent, high point 2,302 m, 27 days, one-way
+- [Pacific Crest Trail – Section Sierra Nevada](https://www.gpxmap3d.com/gpx/pacific-crest-trail-section-sierra-nevada/): Hike near United States — 787 km, +37,744 m ascent, high point 4,001 m, 31 days, one-way
+- [Pacific Crest Trail – Southern California Section](https://www.gpxmap3d.com/gpx/pacific-crest-trail-southern-california-section/): Hike near United States — 1,242 km, +61,141 m ascent, high point 3,997 m, 50 days, one-way
+
+### Peru
+
+- [Alpamayo Trek in the Cordillera Blanca](https://www.gpxmap3d.com/gpx/alpamayo-trek-in-the-cordillera-blanca/): Mountain hike near Santa Cruz, Peru — 120 km, +8,556 m ascent, high point 4,848 m, 5 days, one-way
+- [Ausangate Circuit to Cordillera Huayhuash](https://www.gpxmap3d.com/gpx/tour-de-l-ausangate-a-la-cordillere-huayhuash/): Mountain hike near Ocongate, Peru — 89 km, +4,617 m ascent, high point 5,110 m, 4 days, one-way
+- [Ausangate to Cordillera Huayhuash Trek](https://www.gpxmap3d.com/gpx/ausangate-to-cordillera-huayhuash-trek/): Mountain hike near Peru — 90 km, +4,715 m ascent, high point 5,041 m, 4 days, one-way
+- [Central Andes of Peru](https://www.gpxmap3d.com/gpx/central-andes-of-peru/): Mountain hike near Oyón, Peru — 71 km, +3,852 m ascent, high point 4,793 m, 6 days, one-way
+- [Santa Cruz Trek](https://www.gpxmap3d.com/gpx/trek-du-santa-cruz/): Mountain hike near Peru — 53 km, +2,549 m ascent, high point 4,780 m, 4 days, one-way
+- [Tahuantinsuyu, on the Inca Trail](https://www.gpxmap3d.com/gpx/tahuantinsuyu-on-the-inca-trail/): Hike near Peru — 5,752 km, +109,648 m ascent, high point 5,904 m, 230 days, one-way
+
+### Argentina
+
+- [Crossing Lanín National Park](https://www.gpxmap3d.com/gpx/traversee-du-parc-national-de-lanin/): Hike near Argentina — 113 km, +3,849 m ascent, high point 1,724 m, 5 days, one-way
+- [Fitz Roy, the trekking paradise in Patagonia](https://www.gpxmap3d.com/gpx/fitz-roy-the-trekking-paradise-in-patagonia/): Mountain hike near Laguna Capri, Argentina — 23 km, +1,163 m ascent, high point 1,198 m, loop
+- [Nahuel Huapi National Park](https://www.gpxmap3d.com/gpx/nahuel-huapi-national-park/): Mountain hike near Cerro C.A.B, Argentina — 42 km, +3,363 m ascent, high point 1,972 m, 2 days, one-way
+- [Nahuel Huapi, Cerro Catedral Loop](https://www.gpxmap3d.com/gpx/nahuel-huapi-tour-du-cerro-catedral/): Mountain hike near Argentina — 39 km, +1,919 m ascent, high point 2,041 m, 2 days, one-way
+- [Patagonia Trekking in Nahuel Huapi](https://www.gpxmap3d.com/gpx/patagonia-trekking-in-nahuel-huapi/): Mountain hike near Cerro Tres Valles, Argentina — 81 km, +5,292 m ascent, high point 2,041 m, 3 days, one-way
+
+### Nepal
+
+- [3 Passes Trek](https://www.gpxmap3d.com/gpx/trek-des-3-cols/): Mountain hike near Phortse, Nepal — 130 km, +10,460 m ascent, high point 5,600 m, 5 days, loop
+- [Annapurna Sanctuary](https://www.gpxmap3d.com/gpx/annapurna-sanctuary/): Mountain hike near Nepal — 85 km, +8,326 m ascent, high point 4,140 m, 3 days, one-way
+- [Khopra Ridge](https://www.gpxmap3d.com/gpx/khopra-ridge/): Mountain hike near Annapurna, Nepal — 47 km, +4,093 m ascent, high point 3,684 m, 2 days, one-way
+- [Langtang Valley and Sacred Lakes of Gosainkund](https://www.gpxmap3d.com/gpx/langtang-valley-and-sacred-lakes-of-gosainkund/): Mountain hike near Nepal — 173 km, +14,822 m ascent, high point 4,958 m, 7 days, one-way
+- [Manaslu Circuit](https://www.gpxmap3d.com/gpx/tour-du-manaslu/): Mountain hike near Nepal — 167 km, +17,498 m ascent, high point 5,134 m, 7 days, one-way
+
+### Albania
+
+- [Albania North to South](https://www.gpxmap3d.com/gpx/albania-north-to-south/): Hike near Petran, Albania — 386 km, +9,034 m ascent, high point 1,512 m, 15 days, one-way
+- [Albania North to South](https://www.gpxmap3d.com/gpx/albania-north-to-south-118-km/): Hike near Albania — 118 km, +4,254 m ascent, high point 2,017 m, 5 days, one-way
+- [Albania North to South](https://www.gpxmap3d.com/gpx/albania-north-to-south-milot/): Hike near Milot, Albania — 77 km, +2,037 m ascent, high point 749 m, 3 days, one-way
+- [Albania North to South](https://www.gpxmap3d.com/gpx/albania-north-to-south-ana-e-malit/): Hike near Ana e Malit, Albania — 20 km, +542 m ascent, high point 438 m, one-way
+
+### Austria
+
+- [Austrian Alps, GR 5](https://www.gpxmap3d.com/gpx/austrian-alps-gr-5/): Mountain hike near Bach, Austria — 263 km, +17,419 m ascent, high point 3,241 m, 11 days, one-way
+- [EuroVelo 13 Iron Curtain Trail in the Czech Republic](https://www.gpxmap3d.com/gpx/eurovelo-13-iron-curtain-trail-in-the-czech-republic/): Cycling near Opařany, Austria — 865 km, +17,334 m ascent, high point 1,272 m, one-way
+- [Hike on the Ötztaler Urweg](https://www.gpxmap3d.com/gpx/hike-on-the-otztaler-urweg/): Hike near Umhausen, Austria — 40 km, +3,582 m ascent, high point 1,849 m, 3 days, one-way
+- [Kaiserkrone, Wilder Kaiser Circuit](https://www.gpxmap3d.com/gpx/kaiserkrone-tour-du-massif-de-wilder-kaiser/): Mountain hike near Ellmau, Austria — 59 km, +4,945 m ascent, high point 1,740 m, 2 days, loop
+
+### Croatia
+
+- [Balkan Traverse](https://www.gpxmap3d.com/gpx/balkan-traverse/): Mountain hike near Croatia — 1,351 km, +69,194 m ascent, high point 2,625 m, 54 days, one-way
+- [Crossing Croatia](https://www.gpxmap3d.com/gpx/traversee-de-la-croatie/): Hike near Bunić, Croatia — 477 km, +14,361 m ascent, high point 1,795 m, 19 days, one-way
+- [EuroVelo 8 in Croatia](https://www.gpxmap3d.com/gpx/eurovelo-8-in-croatia/): Cycling near Bogatić, Croatia — 1,137 km, +19,881 m ascent, high point 1,031 m, one-way
+- [On the Banks of the Danube](https://www.gpxmap3d.com/gpx/on-the-banks-of-the-danube/): Hike near Kneževi Vinogradi, Croatia — 103 km, +867 m ascent, high point 153 m, 4 days, one-way
+
+### Iceland
+
+- [Crossing of the Hornstrandir Reserve via the Drangajökull Glacier](https://www.gpxmap3d.com/gpx/crossing-of-the-hornstrandir-reserve-via-the-drangajokull-glacier/): Mountain hike near Iceland — 108 km, +2,963 m ascent, high point 470 m, 4 days, one-way
+- [Fimmvörðuháls](https://www.gpxmap3d.com/gpx/landmannalaugar/): Hike near Fimmvörðuháls, Iceland — 29 km, +1,375 m ascent, high point 1,034 m, loop
+- [Hornstrandir in the forgotten fjords of Iceland](https://www.gpxmap3d.com/gpx/hornstrandir-in-the-forgotten-fjords-of-iceland/): Hike near Litlafell, Iceland — 26 km, +933 m ascent, high point 401 m, loop
+- [Landmannalaugar](https://www.gpxmap3d.com/gpx/landmannalaugar-nor-urnamur/): Hike near Norðurnámur, Iceland — 16 km, +436 m ascent, high point 735 m, loop
+
+### Canada
+
+- [Canoeing on Lake Kipawa](https://www.gpxmap3d.com/gpx/canoeing-on-lake-kipawa/): Kayak near Canada — 52 km, high point 271 m, 2 days, one-way
+- [Pulka snowshoe expedition on Baffin Island in Auyuittuq National Park](https://www.gpxmap3d.com/gpx/pulka-snowshoe-expedition-on-baffin-island-in-auyuittuq-national-park/): Route near Canada — 145 km, +737 m ascent, high point 471 m, 6 days, one-way
+- [Traversée de Charlevoix in Quebec](https://www.gpxmap3d.com/gpx/traversee-de-charlevoix-in-quebec/): Mountain hike near Canada — 87 km, +3,612 m ascent, high point 872 m, 3 days, one-way
+
+### United Kingdom
+
+- [Wales Coast around the Llyn Peninsula](https://www.gpxmap3d.com/gpx/wales-coast-around-the-llyn-peninsula/): Hike near Tudweiliog, United Kingdom — 75 km, +1,817 m ascent, high point 204 m, 4 days, one-way
+- [West Highland Way](https://www.gpxmap3d.com/gpx/west-highland-way/): Hike near Fiarach, United Kingdom — 156 km, +5,592 m ascent, high point 1,319 m, 6 days, one-way
+- [West Highland Way](https://www.gpxmap3d.com/gpx/west-highland-way-river-ba/): Hike near River Ba, United Kingdom — 19 km, +1,245 m ascent, high point 1,084 m, one-way
+
+### Norway
+
+- [Crossing Jotunheimen](https://www.gpxmap3d.com/gpx/traversee-du-jotunheimen/): Mountain hike near Luster, Norway — 166 km, +9,480 m ascent, high point 2,441 m, 7 days, one-way
+- [Lapland on the Finnmark high plateaus](https://www.gpxmap3d.com/gpx/lapland-on-the-finnmark-high-plateaus/): Hike near Norway — 50 km, +1,107 m ascent, high point 536 m, 2 days, loop
+- [Sea Kayaking in Svalbard](https://www.gpxmap3d.com/gpx/sea-kayaking-in-svalbard/): Kayak near Norway — 158 km, high point 11 m, 6 days, one-way
+
+### Slovenia
+
+- [Across Slovenia](https://www.gpxmap3d.com/gpx/across-slovenia/): Mountain hike near Idrija, Slovenia — 336 km, +9,737 m ascent, high point 2,191 m, 13 days, one-way
+- [Around Triglav](https://www.gpxmap3d.com/gpx/around-triglav/): Hike near Bohinj, Slovenia — 48 km, +3,407 m ascent, high point 2,556 m, 4 days, one-way
+- [Slovenia, West to East](https://www.gpxmap3d.com/gpx/slovenia-west-to-east/): Hike near Jesenovo, Slovenia — 622 km, +21,741 m ascent, high point 2,184 m, 25 days, one-way
+
+### Japan
+
+- [Hokkaido](https://www.gpxmap3d.com/gpx/hokkaido/): Cycling near Japan — 227 km, +1,745 m ascent, high point 167 m, one-way
+- [The Shikoku Pilgrimage](https://www.gpxmap3d.com/gpx/the-shikoku-pilgrimage/): Cycling near Kōchi, Japan — 1,007 km, +9,961 m ascent, high point 726 m, loop
+
+### Morocco
+
+- [Grand Traverse of the Central Atlas](https://www.gpxmap3d.com/gpx/grande-traversee-de-l-atlas-central/): Mountain hike near Morocco — 286 km, +16,091 m ascent, high point 4,172 m, 11 days, one-way
+- [High Atlas via the M'Goun (4071 m)](https://www.gpxmap3d.com/gpx/high-atlas-via-the-m-goun-4071-m/): Mountain hike near Morocco — 70 km, +4,311 m ascent, high point 4,081 m, 3 days, one-way
+
+### Türkiye
+
+- [From Edirne to Istanbul](https://www.gpxmap3d.com/gpx/from-edirne-to-istanbul/): Hike near Saray, Türkiye — 340 km, +5,618 m ascent, high point 300 m, 14 days, one-way
+- [Lycian Way](https://www.gpxmap3d.com/gpx/lycian-way/): Hike near Seydikemer, Türkiye — 115 km, +4,577 m ascent, high point 773 m, 5 days, one-way
+
+### Bosnia & Herzegovina
+
+- [Bosnia and Herzegovina](https://www.gpxmap3d.com/gpx/bosnia-and-herzegovina/): Hike near Šanica, Bosnia & Herzegovina — 388 km, +11,156 m ascent, high point 2,070 m, 16 days, one-way
+
+### Belgium
+
+- [GR 16 The Semois Trail](https://www.gpxmap3d.com/gpx/gr-16-the-semois-trail/): Hike near Herbeumont, Belgium — 207 km, +5,817 m ascent, high point 447 m, 8 days, one-way
+
+### Bulgaria
+
+- [Crossing Bulgaria](https://www.gpxmap3d.com/gpx/traversee-de-la-bulgarie/): Hike near Руския камък, Bulgaria — 705 km, +16,413 m ascent, high point 2,917 m, 28 days, one-way
+
+### Serbia
+
+- [Along the Danube in Serbia](https://www.gpxmap3d.com/gpx/bords-du-danube/): Hike near Ivanovo, Serbia — 577 km, +11,978 m ascent, high point 761 m, 23 days, one-way
+
+### Bolivia
+
+- [Illampu Circuit](https://www.gpxmap3d.com/gpx/tour-de-l-illampu/): Mountain hike near Bolivia — 72 km, +4,584 m ascent, high point 5,074 m, 3 days, one-way
+
+### Colombia
+
+- [Colombia in search of the lost city](https://www.gpxmap3d.com/gpx/colombia-in-search-of-the-lost-city/): Hike near Mutanyi, Colombia — 49 km, +3,497 m ascent, high point 1,217 m, 2 days, loop
+
+### Costa Rica
+
+- [Ascent of Cerro Chirripó](https://www.gpxmap3d.com/gpx/ascent-of-cerro-chirripo/): Mountain hike near Rivas, Costa Rica — 36 km, +3,305 m ascent, high point 3,781 m, loop
+
+### Algeria
+
+- [Trek in the Hoggar in Algeria](https://www.gpxmap3d.com/gpx/trek-in-the-hoggar-in-algeria/): Mountain hike near Iseḳḳerâsen, Algeria — 121 km, +4,215 m ascent, high point 2,891 m, 5 days, one-way
+
+### Finland
+
+- [Karhunkierros, the Bear's Trail](https://www.gpxmap3d.com/gpx/karhunkierros-the-bear-s-trail/): Hike near Kuusamo, Finland — 74 km, +1,291 m ascent, high point 466 m, 3 days, one-way
+
+### Hungary
+
+- [Transdanubia](https://www.gpxmap3d.com/gpx/transdanubia/): Hike near Hungary — 368 km, +6,383 m ascent, high point 478 m, 15 days, one-way
+
+### Indonesia
+
+- [Ascent of Mount Rinjani](https://www.gpxmap3d.com/gpx/ascent-of-mount-rinjani/): Mountain hike near Jalur Pendakian Gunung Rinjani via Torean, Indonesia — 36 km, +3,735 m ascent, high point 3,731 m, one-way
+
+### India
+
+- [Miyar Valley in a lost valley of northern India](https://www.gpxmap3d.com/gpx/miyar-valley-in-a-lost-valley-of-northern-india/): Hike near India — 56 km, +2,125 m ascent, high point 3,965 m, 5 days, loop
+
+### Kyrgyzstan
+
+- [In the Tian Shan of the Terskey Alatoo](https://www.gpxmap3d.com/gpx/in-the-tian-shan-of-the-terskey-alatoo/): Mountain hike near Аютор Западный, Kyrgyzstan — 97 km, +4,837 m ascent, high point 3,748 m, 4 days, one-way
+
+### Montenegro
+
+- [Montenegro](https://www.gpxmap3d.com/gpx/montenegro/): Hike near Potrk Mandića, Montenegro — 350 km, +13,309 m ascent, high point 2,139 m, 14 days, one-way
+
+### North Macedonia
+
+- [North Macedonia](https://www.gpxmap3d.com/gpx/north-macedonia/): Mountain hike near North Macedonia — 316 km, +10,531 m ascent, high point 2,456 m, 13 days, one-way
+
+### Malaysia
+
+- [Mount Kinabalu and the world's highest via ferrata](https://www.gpxmap3d.com/gpx/mount-kinabalu-and-the-world-s-highest-via-ferrata/): Hike near Timpohon Summit Trail, Malaysia — 27 km, +2,803 m ascent, high point 4,088 m, loop
+
+### Netherlands
+
+- [EuroVelo 19, the Meuse Cycle Route](https://www.gpxmap3d.com/gpx/eurovelo-19-the-meuse-cycle-route/): Cycling near Bièvre, Netherlands — 1,083 km, +9,609 m ascent, high point 474 m, one-way
+
+### New Zealand
+
+- [Tongariro Northern Circuit](https://www.gpxmap3d.com/gpx/tongariro-northern-circuit/): Hike near New Zealand — 44 km, +1,608 m ascent, high point 1,842 m, 2 days, loop
+
+### Portugal
+
+- [On the Rota Vicentina](https://www.gpxmap3d.com/gpx/on-the-rota-vicentina/): Hike near Odemira, Portugal — 137 km, +2,568 m ascent, high point 294 m, 5 days, one-way
+
+### Sweden
+
+- [Höga Kustenleden, the High Coast Trail](https://www.gpxmap3d.com/gpx/hoga-kustenleden-the-high-coast-trail/): Mountain hike near Vibyggerå distrikt, Sweden — 128 km, +3,505 m ascent, high point 264 m, 5 days, one-way
+
+### Tajikistan
+
+- [Pamir Grand Traverse](https://www.gpxmap3d.com/gpx/pamir-grand-traverse/): Mountain hike near Tajikistan — 47 km, +2,554 m ascent, high point 5,011 m, 2 days, one-way
+
+### Taiwan
+
+- [Taroko National Park Ascent of Mount Nanhu](https://www.gpxmap3d.com/gpx/taroko-national-park-ascent-of-mount-nanhu/): Hike near Taichung, Taiwan — 16 km, +2,631 m ascent, high point 3,596 m, one-way
+
+### Kosovo
+
+- [Hiking in Kosovo](https://www.gpxmap3d.com/gpx/hiking-in-kosovo/): Hike near Kosovo — 93 km, +2,616 m ascent, high point 2,068 m, 6 days, one-way
+
+### South Africa
+
+- [Olifants Trail trek in Kruger](https://www.gpxmap3d.com/gpx/olifants-trail-trek-in-kruger/): Hike near South Africa — 37 km, +815 m ascent, high point 338 m, 4 days, one-way
+
+## Optional
+
+- [Full route descriptions](https://www.gpxmap3d.com/llms-full.txt)
