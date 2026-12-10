@@ -20,13 +20,6 @@
     </script>
 
     <link rel="canonical" href="https://www.gpxmap3d.com/" />
-    <link rel="alternate" hreflang="fr" href="https://www.gpxmap3d.com/" />
-    <link rel="alternate" hreflang="en" href="https://www.gpxmap3d.com/guide/" />
-    <link rel="alternate" hreflang="es" href="https://www.gpxmap3d.com/es/guide/" />
-    <link rel="alternate" hreflang="pt" href="https://www.gpxmap3d.com/pt/guide/" />
-    <link rel="alternate" hreflang="de" href="https://www.gpxmap3d.com/de/guide/" />
-    <link rel="alternate" hreflang="it" href="https://www.gpxmap3d.com/it/guide/" />
-    <link rel="alternate" hreflang="x-default" href="https://www.gpxmap3d.com/" />
 
     <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Discord, Slack…). The
          absolute og:image URL is required — strict scrapers reject relative
@@ -196,6 +189,32 @@
       }
       @keyframes boot-spin { to { transform: rotate(360deg); } }
     </style>
+    <!-- Site identity for search engines and AI assistants: the brand, its
+         native app on the App Store, and the GPX routes library. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.gpxmap3d.com/#org",
+          "name": "GPX Map 3D",
+          "url": "https://www.gpxmap3d.com/",
+          "logo": "https://www.gpxmap3d.com/icons/pwa-512.png",
+          "sameAs": ["https://apps.apple.com/app/id6821367359"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.gpxmap3d.com/#website",
+          "name": "GPX Map 3D",
+          "url": "https://www.gpxmap3d.com/",
+          "inLanguage": ["en", "fr", "de", "es", "it", "pt"],
+          "publisher": { "@id": "https://www.gpxmap3d.com/#org" },
+          "hasPart": { "@type": "CollectionPage", "name": "GPX routes library", "url": "https://www.gpxmap3d.com/gpx/" }
+        }
+      ]
+    }
+    </script>
     <script type="module" crossorigin src="/assets/index-DTRzwnBm.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CkHs8_pu.css">
   </head>

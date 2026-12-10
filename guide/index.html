@@ -468,6 +468,32 @@ section.final-cta p { color: var(--text-dim); margin: 0 0 28px; }
 .mac-banner .btn { padding: 12px 18px; }
 @media (max-width: 560px) { .mac-banner-card { flex-direction: column; align-items: stretch; text-align: center; } .mac-banner .btn { justify-content: center; } }
 </style>
+    <!-- Site identity for search engines and AI assistants: the brand, its
+         native app on the App Store, and the GPX routes library. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.gpxmap3d.com/#org",
+          "name": "GPX Map 3D",
+          "url": "https://www.gpxmap3d.com/",
+          "logo": "https://www.gpxmap3d.com/icons/pwa-512.png",
+          "sameAs": ["https://apps.apple.com/app/id6821367359"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.gpxmap3d.com/#website",
+          "name": "GPX Map 3D",
+          "url": "https://www.gpxmap3d.com/",
+          "inLanguage": ["en", "fr", "de", "es", "it", "pt"],
+          "publisher": { "@id": "https://www.gpxmap3d.com/#org" },
+          "hasPart": { "@type": "CollectionPage", "name": "GPX routes library", "url": "https://www.gpxmap3d.com/gpx/" }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
